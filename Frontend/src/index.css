@@ -1,0 +1,25 @@
+@import "tailwindcss";
+/* after @tailwind base/components/utilities */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.blob {
+  transform: translate3d(0,0,0);
+  will-change: transform, opacity;
+  animation: blobFloat 8s ease-in-out infinite;
+}
+
+@keyframes blobFloat {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(8px, -6px, 0) scale(1.02); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+/* ensure cursor element uses GPU transform */
+:root {
+  --parallax-x: 0px;
+  --parallax-y: 0px;
+}
