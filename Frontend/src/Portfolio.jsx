@@ -298,7 +298,7 @@ export default function Portfolio() {
 
                     {/* VIEW RESUME */}
                     <a
-                        href="../public/KrishnaResume.pdf"   // <-- public/ mat likhna!
+                        href="/KrishnaResume.pdf"  // <-- public/ mat likhna!
                         target="_blank"
                         rel="noopener noreferrer"
                         className="px-5 py-2 rounded-md bg-gradient-to-r from-cyan-400 to-blue-500 text-black font-semibold shadow hover:scale-105 transition"
@@ -308,7 +308,7 @@ export default function Portfolio() {
 
                     {/* DOWNLOAD RESUME */}
                     <a
-                        href="/KrishnaResume.pdf"   // <-- file yahi se load hogi
+                        href="/KrishnaResume.pdf"  // <-- file yahi se load hogi
                         download="Krishna-Resume.pdf"
                         className="px-5 py-2 rounded-md bg-gray-800 text-white hover:scale-105 transition"
                     >
